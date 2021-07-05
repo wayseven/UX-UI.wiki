@@ -14,10 +14,10 @@ Let's take into consideration the next example of the data table:
 | Bono     | Blocked   | 13/5/2021    |
 
 ## Tasks
-1. Create sketch and wireframe
-2. Create a user flow diagram
-3. Create a mock 
-4. Highfidelity prototype
+1. [Create sketch and wireframe](https://github.com/wayseven/UX-UI/wiki/Assignment-details/_edit#task-1---sketches-and-wireframes)
+2. [Create a user flow diagram](https://github.com/wayseven/UX-UI/wiki/Assignment-details/_edit#task-2---user-flow-diagram)
+3. [Create a mock](https://github.com/wayseven/UX-UI/wiki/Assignment-details/_edit#task-3---create-a-mock)
+4. [Highfidelity prototype](https://github.com/wayseven/UX-UI/wiki/Assignment-details/_edit#task-4---high-fidelity-prototype)
 
 Additional task (surplus):
 * Interface and interaction flow
@@ -30,12 +30,12 @@ After analyzing the task and identifying the problems and finding solutions, go 
 In this task, you will take us to throw all steps that a user will take through UI to complete a filtering task. 
 Once again it is up to you which tool will be used for this task, in our interest is just to get a clear picture of the users' steps to achieve their filtering goals.
 
-### Create a Mock
+### Task 3 - Create a Mock
 This is a bit demanding task because it will be needed to start with a design system besides mocking final UI pages. 
 Here we will consider high-fidelity mocks, so it is the task where you need to create needed atoms and molecules of components.
 Once again it is up to you which tool will be used for this task, but the preferred tool for this one is Figma. Also, you have absolute freedom to define and use colors and fonts that you like.
 
-### High fidelity prototype
+### Task 4 - High fidelity prototype
 In this task, it would be nice to have the final picture rounded up with some high-fidelity prototype. Once again it is up to you which tool will be used but again preferred tool would be Figma.
 
 ### Aditional tasks
