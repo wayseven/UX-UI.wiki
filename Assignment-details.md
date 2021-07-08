@@ -33,7 +33,7 @@ Once again, it is up to you which tool will be used for this task, in our intere
 ### Task 3 - Create a Mock
 This is a bit demanding task because it will be needed to start with a design system besides mocking final UI pages. 
 Here we will consider high-fidelity mocks, so it is the task where you need to create needed atoms and molecules of components.
-Once again it is up to you which tool will be used for this task, but the preferred tool for this one is Figma. Also, you have absolute freedom to define and use colors and fonts that you like.
+Once again, it is up to you which tool will be used for this task, but the preferred tool for this one is Figma. Also, you have absolute freedom to define and use colors and fonts that you like.
 
 ### Task 4 - High fidelity prototype
 In this task, it would be nice to have the final picture rounded up with some high-fidelity prototype. Once again, it is up to you which tool will be used but again preferred tool would be Figma.
