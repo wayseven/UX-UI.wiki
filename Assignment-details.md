@@ -36,7 +36,7 @@ Here we will consider high-fidelity mocks, so it is the task where you need to c
 Once again it is up to you which tool will be used for this task, but the preferred tool for this one is Figma. Also, you have absolute freedom to define and use colors and fonts that you like.
 
 ### Task 4 - High fidelity prototype
-In this task, it would be nice to have the final picture rounded up with some high-fidelity prototype. Once again it is up to you which tool will be used but again preferred tool would be Figma.
+In this task, it would be nice to have the final picture rounded up with some high-fidelity prototype. Once again, it is up to you which tool will be used but again preferred tool would be Figma.
 
 ### Additional tasks
 These tasks are not mandatory they will be considered as surplus.
