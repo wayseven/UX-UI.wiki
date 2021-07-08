@@ -28,7 +28,7 @@ After analyzing the task and identifying the problems and finding solutions, go 
 
 ### Task 2 - User flow diagram
 In this task, you will take us to throw all steps that a user will take through UI to complete a filtering task. 
-Once again it is up to you which tool will be used for this task, in our interest is just to get a clear picture of the users' steps to achieve their filtering goals.
+Once again, it is up to you which tool will be used for this task, in our interest is just to get a clear picture of the users' steps to achieve their filtering goals.
 
 ### Task 3 - Create a Mock
 This is a bit demanding task because it will be needed to start with a design system besides mocking final UI pages. 
