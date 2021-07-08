@@ -24,7 +24,7 @@ Additional task (surplus):
 * Information architecture
 
 ### Task 1 - Sketches and wireframes
-After analyzing the task and identifying the problems and finding solutions, go with one solution and present a solution in a few sketches and wireframes. For this task, choose whatever suits you the best. Is that paper and pencil or some wireframes tool it is fine with us, we are just interested in the proposed solution. 
+After analyzing the task, identifying the problems, and finding solutions, go with one solution and present it in a few sketches and wireframes. For this task, choose whatever suits you the best. Is that paper and pencil or some wireframes tool it is fine with us, we are just interested in the proposed solution. 
 
 ### Task 2 - User flow diagram
 In this task, you will take us to throw all steps that a user will take through UI to complete a filtering task. 
