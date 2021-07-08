@@ -48,4 +48,3 @@ Interface and interaction flow - it is very helpful to create animations to show
 [Wayseven](https://wayseven.com)
 
 [to the top](https://github.com/wayseven/UX-UI/wiki/Assignment-details#intro)
-
