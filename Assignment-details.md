@@ -47,4 +47,4 @@ Interface and interaction flow - it is very helpful to create animations to show
 ## License 
 [Wayseven](https://wayseven.com)
 
-[to the top](https://github.com/wayseven/UX-UI/wiki/Assignment-details#Intro - Use case)
+[to the top](https://github.com/wayseven/UX-UI/wiki/Assignment-details#Intro)
