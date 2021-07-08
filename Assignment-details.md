@@ -43,8 +43,3 @@ These tasks are not mandatory they will be considered as surplus.
 Information architecture - serves to visualize in more detail the user flow through the screens and this is a good tool that can be used later by the product owner and developers.
 
 Interface and interaction flow - it is very helpful to create animations to show what the transitions and user flows of the interfaces would look like, and it is a great tool to clarify a lot of developers' ambiguities.
-
-## License 
-[Wayseven](https://wayseven.com)
-
-[to the top](https://github.com/wayseven/UX-UI/wiki/Assignment-details#Intro)
