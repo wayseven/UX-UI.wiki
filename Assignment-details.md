@@ -38,7 +38,7 @@ Once again it is up to you which tool will be used for this task, but the prefer
 ### Task 4 - High fidelity prototype
 In this task, it would be nice to have the final picture rounded up with some high-fidelity prototype. Once again it is up to you which tool will be used but again preferred tool would be Figma.
 
-### Aditional tasks
+### Additional tasks
 These tasks are not mandatory they will be considered as surplus.
 Information architecture - serves to visualize in more detail the user flow through the screens and this is a good tool that can be used later by the product owner and developers.
 
