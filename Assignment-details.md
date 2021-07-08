@@ -1,5 +1,5 @@
 # Intro - Use case
-We need to enable users to search a data table with n columns. To do so we need to create a filtering component that will enable the filtering of each column. Columns can contain data of different data types, like: 
+We need to enable users to search a data table with n columns. To do so, we need to create a filtering component that will enable the filtering of each column. Columns can contain data of different data types, like: 
 * text columns
 * date-time columns
 * state columns
